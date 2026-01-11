@@ -2,13 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Penguin Jump</title>
   <link href='/style.css' rel='stylesheet'>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
+  <div id="score">Score: 0</div>
+  <canvas id="gameCanvas"></canvas>
+  <div id="gameOver">
+    <h1>Game Over</h1>
+    <p>Your score: <span id="finalScore">0</span></p>
+    <button id="restartButton">Restart</button>
+  </div>
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
 </html>
